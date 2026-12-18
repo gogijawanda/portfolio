@@ -1,0 +1,156 @@
+{
+  "LeetCode": {
+    "handle": "gogijawanda",
+    "metrics": [
+      {
+        "label": "Solved",
+        "value": 447
+      },
+      {
+        "label": "Easy",
+        "value": 233
+      },
+      {
+        "label": "Medium",
+        "value": 185
+      },
+      {
+        "label": "Hard",
+        "value": 29
+      }
+    ],
+    "badges": [
+      {
+        "name": "365 Days Badge",
+        "image": "https://assets.leetcode.com/static_assets/marketing/lg365.png"
+      },
+      {
+        "name": "Annual Badge 2026",
+        "image": "https://assets.leetcode.com/static_assets/others/2026_1080_1080.png"
+      },
+      {
+        "name": "200 Days Badge 2026",
+        "image": "https://assets.leetcode.com/static_assets/others/200_1080_1080.png"
+      },
+      {
+        "name": "100 Days Badge 2026",
+        "image": "https://assets.leetcode.com/static_assets/others/100_1080_1080.png"
+      },
+      {
+        "name": "50 Days Badge 2026",
+        "image": "https://assets.leetcode.com/static_assets/others/50_1080_1080.png"
+      },
+      {
+        "name": "50 Days Badge 2025",
+        "image": "https://assets.leetcode.com/static_assets/others/lg2550.png"
+      },
+      {
+        "name": "Oct LeetCoding Challenge",
+        "image": "https://leetcode.com/static/images/badges/dcc-2026-10.png"
+      }
+    ]
+  },
+  "GeeksforGeeks": {
+    "handle": "gurwinderc7bh",
+    "metrics": [
+      {
+        "label": "Problems solved",
+        "value": 101
+      },
+      {
+        "label": "Coding score",
+        "value": 291
+      },
+      {
+        "label": "Institute rank",
+        "value": "#73"
+      },
+      {
+        "label": "Best POTD streak",
+        "value": "5 days"
+      }
+    ],
+    "badges": []
+  },
+  "Codeforces": {
+    "handle": "GurwinderSingh",
+    "metrics": [
+      {
+        "label": "Solved",
+        "value": 15
+      },
+      {
+        "label": "Rating",
+        "value": 721
+      },
+      {
+        "label": "Peak rating",
+        "value": 721
+      },
+      {
+        "label": "Best streak",
+        "value": "2 days"
+      }
+    ],
+    "badges": []
+  },
+  "CodeChef": {
+    "handle": "adroit_camp_62",
+    "metrics": [
+      {
+        "label": "Problems solved",
+        "value": 1
+      },
+      {
+        "label": "Contests",
+        "value": 0
+      },
+      {
+        "label": "Practice paths",
+        "value": 1
+      },
+      {
+        "label": "500–1000 path",
+        "value": "1%"
+      }
+    ],
+    "badges": []
+  },
+  "HackerRank": {
+    "handle": "gurwindergogi071",
+    "metrics": [
+      {
+        "label": "Problem Solving",
+        "value": 53
+      },
+      {
+        "label": "Java",
+        "value": 20
+      },
+      {
+        "label": "SQL",
+        "value": 12
+      }
+    ],
+    "badges": [
+      {
+        "type": "problem-solving",
+        "name": "Problem Solving",
+        "stars": 5,
+        "level": 3
+      },
+      {
+        "type": "java",
+        "name": "Java",
+        "stars": 5,
+        "level": 3
+      },
+      {
+        "type": "sql",
+        "name": "SQL",
+        "stars": 1,
+        "level": 1
+      }
+    ]
+  }
+}

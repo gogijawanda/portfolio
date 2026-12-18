@@ -1,0 +1,225 @@
+.featured-project {
+  display: grid;
+  grid-template-columns: 1fr 1.04fr;
+  gap: 6%;
+  padding: clamp(25px, 4vw, 58px);
+  align-items: center;
+  margin-bottom: 22px;
+  background:
+    radial-gradient(ellipse at 85% 80%, #4f42da50, transparent 63%),
+    radial-gradient(ellipse at 0% 0%, #2534ac25, transparent 65%), var(--panel);
+  border-color: #818cff54;
+}
+.featured-project > div {
+  min-width: 0;
+}
+.featured-project small {
+  color: var(--blue);
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 660;
+  letter-spacing: 0.12em;
+}
+.featured-project h3 {
+  font-size: clamp(44px, 4.7vw, 70px);
+  margin: 18px 0 0;
+  letter-spacing: -0.06em;
+  font-weight: 740;
+}
+.featured-project h3 span {
+  color: #907ffa;
+}
+.light .featured-project h3 span {
+  color: #6043cc;
+}
+.project-tags {
+  list-style: none;
+  margin: 0 0 30px;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.project-tags li {
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 540;
+  padding: 5px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--line);
+  color: var(--soft);
+  background: #6872db0b;
+}
+.featured-project .primary {
+  color: white;
+}
+.snippet {
+  border: 1px solid #8684ed55;
+  border-radius: 16px;
+  background: #0a0d1b;
+  box-shadow:
+    0 24px 45px -17px #08092abc,
+    0 1px 0 inset #ffffff22;
+  color: #edf0ff;
+  overflow: hidden;
+}
+.snippet-bar,
+.snippet-tabs,
+.snippet-case {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid #ffffff19;
+  padding: 15px 21px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.snippet-bar {
+  background: #15182e;
+}
+.snippet-bar svg {
+  color: #a399ff;
+}
+.snippet-dots {
+  margin: 0 22px 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffbe66;
+  box-shadow:
+    -14px 0 #ff728a,
+    14px 0 #55dbaa;
+}
+.snippet-tabs {
+  padding: 0 19px;
+  gap: 20px;
+}
+.snippet-tabs button {
+  font-size: 12px;
+  padding: 13px 0;
+  color: #a9b2c9;
+  border-bottom: 2px solid transparent;
+}
+.snippet-tabs button:hover,
+.snippet-tabs button[aria-pressed="true"] {
+  color: #c0afff;
+  border-color: currentColor;
+}
+.snippet pre {
+  margin: 0;
+  padding: 16px 18px;
+  line-height: 1.7;
+  font-size: clamp(11px, 1vw, 14px);
+  min-height: 18.4em;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  tab-size: 2;
+  color: #c6d3f5;
+}
+.snippet pre span {
+  display: inline-block;
+  width: 3em;
+  user-select: none;
+  color: #7183a8;
+}
+.snippet pre strong {
+  font-weight: 500;
+  color: #ba97ff;
+}
+.snippet pre strong:nth-of-type(even) {
+  color: #69d6ef;
+}
+.snippet-case {
+  font: 12px monospace;
+  flex-wrap: wrap;
+  gap: 5px 9px;
+  color: #63e0be;
+  border-bottom: none;
+  border-top: 1px solid #ffffff19;
+}
+.snippet-case span {
+  color: #afb8d3;
+}
+.snippet-case span:last-child {
+  margin-left: auto;
+}
+.work-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(23px, 2.7vw, 35px);
+  background:
+    linear-gradient(155deg, rgba(var(--rgb), 0.095), transparent 60%),
+    var(--panel);
+}
+.work-card .stack {
+  width: 100%;
+  height: 125px;
+}
+.work-card h3 {
+  margin: 26px 0 0;
+}
+.work-card p {
+  margin: 12px 0 20px;
+}
+.work-card a {
+  margin-top: auto;
+  font-size: 14px;
+  font-weight: 560;
+}
+.work-card a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+@media (max-width: 1050px) {
+  .featured-project {
+    gap: 4%;
+    padding: 28px;
+  }
+  .snippet pre {
+    font-size: 11px;
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 895px) {
+  .featured-project {
+    grid-template-columns: 100%;
+    gap: 26px;
+  }
+  .snippet pre {
+    font-size: 13px;
+  }
+}
+@media (max-width: 540px) {
+  .featured-project {
+    padding: 19px;
+  }
+  .snippet pre {
+    font-size: clamp(11px, 2.8vw, 13px);
+    padding-inline: 10px;
+  }
+  .snippet pre span {
+    width: 2.2em;
+  }
+  .snippet-case {
+    font-size: 11px;
+    padding-inline: 10px;
+    display: grid;
+    grid-template-columns: auto 1fr;
+  }
+  .snippet-case span:last-child {
+    margin: 0;
+  }
+  .snippet-tabs {
+    gap: 14px;
+    padding: 0 11px;
+  }
+  .snippet-tabs button {
+    font-size: 11px;
+  }
+  .featured-project p,
+  .work-card p {
+    font-size: 15px;
+  }
+}
